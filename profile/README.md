@@ -5,8 +5,6 @@
   </picture>
 </a>
 
-<br><br>
-
 Symzo Labs designs, builds and runs software: web and mobile apps, AI chatbots and agents, and the
 automations that connect them. You work with one senior team from the first plan to the product
 running in production.
